@@ -28,4 +28,7 @@ python3 main.py   # writes /output/entry.png (1024x1024, < 1 MiB)
 ```
 
 Deterministic: two runs produce byte-identical PNGs. Needs only
-Python 3 + Pillow, no network, no clock.
+Python 3 standard library — no Pillow, no fonts from disk, no
+network, no clock. The PNG encoder, canvas, drawing primitives and
+the 5x7 bitmap font are all implemented in `main.py` (v2 rewrite:
+the v1 used Pillow, which the grader sandbox does not have).
